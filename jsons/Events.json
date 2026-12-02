@@ -12,7 +12,7 @@
         "text": "Plague",
         "uniques": [
           "Triggers a [Plague] event",
-          "Set [Fortune Cooldown] to [floor(12 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
+          "Set [Fortune Cooldown] to [floor(8 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
           "Only available <when number of [[Population] in [All] Cities] is more than [19]>"
         ]
       },
@@ -20,14 +20,14 @@
         "text": "Bountiful Harvest",
         "uniques": [
           "Triggers a [Bountiful Harvest] event",
-          "Set [Fortune Cooldown] to [floor(12 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>"
+          "Set [Fortune Cooldown] to [floor(8 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>"
         ]
       },
       {
         "text": "Drought",
         "uniques": [
           "Triggers a [Drought] event",
-          "Set [Fortune Cooldown] to [floor(12 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
+          "Set [Fortune Cooldown] to [floor(8 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
           "Only available <when number of [Cities] is more than [1]>"
         ]
       },
@@ -35,7 +35,7 @@
         "text": "Gold Rush",
         "uniques": [
           "Triggers a [Gold Rush] event",
-          "Set [Fortune Cooldown] to [floor(12 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
+          "Set [Fortune Cooldown] to [floor(8 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
           "Only available <when number of [[Owned [Gold Ore] Tiles] + [Owned [Silver] Tiles]] is more than [0]>"
         ]
       },
@@ -43,14 +43,14 @@
         "text": "Comet",
         "uniques": [
           "Triggers a [Comet] event",
-          "Set [Fortune Cooldown] to [floor(12 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>"
+          "Set [Fortune Cooldown] to [floor(8 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>"
         ]
       },
       {
         "text": "Pirate Raid",
         "uniques": [
           "Triggers a [Pirate Raid] event",
-          "Set [Fortune Cooldown] to [floor(12 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
+          "Set [Fortune Cooldown] to [floor(8 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
           "Only available <when number of [[Coastal] Cities] is more than [0]> <when number of [[{Military} {Water}] Units] is equal to [0]>"
         ]
       },
@@ -58,7 +58,7 @@
         "text": "Mercenary Band",
         "uniques": [
           "Triggers a [Mercenary Band] event",
-          "Set [Fortune Cooldown] to [floor(12 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
+          "Set [Fortune Cooldown] to [floor(8 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
           "Only available <starting from the [Classical era]>"
         ]
       },
@@ -66,14 +66,23 @@
         "text": "Wandering Scholar",
         "uniques": [
           "Triggers a [Wandering Scholar] event",
-          "Set [Fortune Cooldown] to [floor(12 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>"
+          "Set [Fortune Cooldown] to [floor(8 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Wandering Wizard",
+        "uniques": [
+          "Triggers a [Wandering Wizard] event",
+          "Set [Fortune Cooldown] to [floor(8 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
+          "Only available <starting from the [Classical era]> <before the [Industrial era]>",
+          "[+100]% weight to this choice for AI decisions"
         ]
       },
       {
         "text": "Great Fire",
         "uniques": [
           "Triggers a [Great Fire] event",
-          "Set [Fortune Cooldown] to [floor(12 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
+          "Set [Fortune Cooldown] to [floor(8 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
           "Only available <when number of [[Population] in [All] Cities] is more than [11]>"
         ]
       },
@@ -81,7 +90,7 @@
         "text": "Heresy",
         "uniques": [
           "Triggers a [Heresy] event",
-          "Set [Fortune Cooldown] to [floor(12 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
+          "Set [Fortune Cooldown] to [floor(8 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
           "Only available <after founding a religion>"
         ]
       }
@@ -364,6 +373,72 @@
         ],
         "uniques": [
           "Gain [25] [Culture] <(modified by game speed)>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Wandering Wizard",
+    "text": "A wizard in a robe embroidered with stars arrives at court, leaning on a humming staff. His beard is slightly singed. \"I sell small wonders,\" he says, \"and one terrible one.\"",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Buy the Meteor spell",
+        "civilopediaText": [
+          {
+            "text": "Pay 300 Gold (scaled by game speed). A Meteor waits in your capital: aim it at a tile within 10 tiles and a meteorite falls on it and on every tile around it, like a small atomic bomb. One use. Striking a civilization you're not at war with declares war (not during a peace treaty), and the world won't forget it."
+          }
+        ],
+        "uniques": [
+          "Gain [-300] [Gold] <(modified by game speed)> <hidden from users>",
+          "[1] free [Meteor] units appear",
+          "Only available <when number of [Gold] is more than [floor(299 * [Speed modifier for [Gold]] / 100)]> <when nuclear weapons are enabled> <when number of [[Meteor] Units] is less than [1]>"
+        ]
+      },
+      {
+        "text": "Buy the Meteor on credit",
+        "civilopediaText": [
+          {
+            "text": "No gold needed now: the Meteor arrives at once and you pay the wizard 15 Gold per turn for 30 turns (scaled by game speed), half again the price. Same spell as above."
+          }
+        ],
+        "uniques": [
+          "Set [Meteor Debt] to [floor(30 * [Speed modifier for [Food]] / 100 + 0.5)] <hidden from users>",
+          "[1] free [Meteor] units appear",
+          "Only available <when nuclear weapons are enabled> <when number of [[Meteor] Units] is less than [1]> <when number of [Meteor Debt] is less than [1]>"
+        ]
+      },
+      {
+        "text": "Ask for alchemy",
+        "civilopediaText": [
+          {
+            "text": "He promises to turn lead into 200 Gold (scaled by game speed). It works about half the time."
+          }
+        ],
+        "uniques": [
+          "Gain [200] [Gold] <with [50]% chance> <(modified by game speed)>"
+        ]
+      },
+      {
+        "text": "Ask him to bless the fields",
+        "civilopediaText": [
+          {
+            "text": "+25% growth in all cities for 8 turns (scaled by game speed)."
+          }
+        ],
+        "uniques": [
+          "Set [Harvest Festival] to [max([Harvest Festival], floor(8 * [Speed modifier for [Food]] / 100 + 0.5))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Burn the sorcerer!",
+        "civilopediaText": [
+          {
+            "text": "The priests are delighted: +40 Faith (scaled by game speed)."
+          }
+        ],
+        "uniques": [
+          "Gain [40] [Faith] <(modified by game speed)>"
         ]
       }
     ]

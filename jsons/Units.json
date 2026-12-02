@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Meteor",
+    "unitType": "Missile",
+    "movement": 1,
+    "strength": 100,
+    "rangedStrength": 100,
+    "range": 10,
+    "cost": 300,
+    "uniques": [
+      "Nuclear weapon of Strength [1]",
+      "Blast radius [1]",
+      "Unbuildable",
+      "Cannot be purchased",
+      "Uncapturable",
+      "Limited to [1] per Civilization",
+      "[-100]% maintenance costs"
+    ],
+    "attackSound": "nuke",
+    "civilopediaText": [
+      {
+        "text": "A falling star, bottled by a wandering wizard (Fortunes event, Classical to Renaissance era)."
+      },
+      {
+        "text": "Aim it at a tile within 10 tiles of the city where it waits: a meteorite strikes that tile and every tile around it, like a small atomic bomb. Units there are destroyed or badly hurt, a city loses population and buildings, and fallout covers the land."
+      },
+      {
+        "text": "One use. Striking a civilization you are not at war with declares war on it (impossible during a peace treaty). Every civilization you know will remember it."
+      }
+    ]
+  }
+]

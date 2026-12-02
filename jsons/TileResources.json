@@ -105,5 +105,24 @@
         "text": "The number shown is the turns remaining."
       }
     ]
+  },
+  {
+    "name": "Meteor Debt",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor",
+      "Not shown on world screen <when number of [Meteor Debt] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "You bought the wizard's Meteor on credit: -15 Gold per turn in the capital."
+      },
+      {
+        "text": "The number shown is the turns remaining."
+      }
+    ]
   }
 ]
